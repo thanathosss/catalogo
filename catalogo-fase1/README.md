@@ -10,10 +10,9 @@ Parte A: Álvaro
 Parte B: Ágata
 Parte C: Hernán
 | Fase | A | B | C |
-| --- | --- | --- | --- |
-| 1 – DOM | | | |
-| 2 – Eventos y formularios | | | |
-| 3 – Comunicación asíncrona | | | |
+| 1 – DOM
+| 2 – Eventos y formularios
+| 3 – Comunicación asíncrona
 
 ## Pruebas
 
