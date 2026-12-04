@@ -2,10 +2,13 @@
 
 ## Temática
 
-Qué contiene el catálogo. Añadid una captura de pantalla.
+El cátalogo trata sobre videojuegos. Añadid una captura de pantalla.
 
 ## Grupo y reparto
 
+Parte A: Álvaro
+Parte B: Ágata
+Parte C: Hernán
 | Fase | A | B | C |
 | --- | --- | --- | --- |
 | 1 – DOM | | | |
@@ -17,14 +20,14 @@ Qué contiene el catálogo. Añadid una captura de pantalla.
 Navegadores probados y diferencias encontradas:
 
 | Funcionalidad | Qué se prueba | Dato introducido | Resultado esperado | Resultado obtenido |
-| --- | --- | --- | --- | --- |
-| | | | | |
+| ------------- | ------------- | ---------------- | ------------------ | ------------------ |
+|               |               |                  |                    |                    |
 
 ## Uso de IA
 
 | Alumno | Herramientas | Para qué |
-| --- | --- | --- |
-| | | |
+| ------ | ------------ | -------- |
+|        |              |          |
 
 Conversaciones principales: carpeta `ia/`.
 
